@@ -1,0 +1,2 @@
+A basic HTML website with 3 recipes each with their own image, description, ingredients, and steps on how to make.
+To do this I had to use basic syntax to build each section and within the sytanx itself I attempted to keep the nesting consistent and clean
